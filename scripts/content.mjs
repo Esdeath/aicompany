@@ -16,6 +16,13 @@ const companyProfiles = {
     person: '王宁',
     description: '通过王宁的访谈、演讲、公司报道与历年财报，了解潮玩、IP 与品牌经营。',
   },
+  深度求索: {
+    id: 'deepseek',
+    name: 'DeepSeek 深度求索',
+    person: '梁文锋',
+    people: ['梁文锋', '陈德里'],
+    description: 'DeepSeek（杭州深度求索）由幻方量化孵化、梁文锋实际控制。收录梁文锋的公开演讲与两次「暗涌」长访、陈德里的 GTC 演讲与乌镇对话，以及内部交流会实录，理解其开源路线、AGI 判断与组织方式。',
+  },
   腾讯: {
     id: 'tencent',
     name: '腾讯',
